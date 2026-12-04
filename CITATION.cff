@@ -1,16 +1,47 @@
-cff-version: 1.2.0
-message: If you use this software, please cite it as below.
-title: 'ABCdeZ.jl: Simulation-based Bayesian inference and model evidence estimation in Julia'
-type: software
+cff-version: "1.2.0"
 authors:
-- given-names: Maurice
-  family-names: Langhinrichs
-  orcid: https://orcid.org/0000-0001-8529-5749
-- given-names: Thomas
-  family-names: Höfer
-  orcid: https://orcid.org/0000-0003-3560-8780
-- given-names: Nils B.
-  family-names: Becker
-  orcid: https://orcid.org/0000-0002-7490-6425
-repository-code: https://github.com/mauricelanghinrichs/ABCdeZ.jl
-license: MIT
+- family-names: Langhinrichs
+  given-names: Maurice
+  orcid: "https://orcid.org/0000-0001-8529-5749"
+- family-names: Höfer
+  given-names: Thomas
+  orcid: "https://orcid.org/0000-0003-3560-8780"
+- family-names: Becker
+  given-names: Nils B.
+  orcid: "https://orcid.org/0000-0002-7490-6425"
+contact:
+- family-names: Langhinrichs
+  given-names: Maurice
+  orcid: "https://orcid.org/0000-0001-8529-5749"
+- family-names: Becker
+  given-names: Nils B.
+  orcid: "https://orcid.org/0000-0002-7490-6425"
+doi: 10.5281/zenodo.24309988
+message: If you use this software, please cite our article in the
+  Journal of Open Source Software.
+preferred-citation:
+  authors:
+  - family-names: Langhinrichs
+    given-names: Maurice
+    orcid: "https://orcid.org/0000-0001-8529-5749"
+  - family-names: Höfer
+    given-names: Thomas
+    orcid: "https://orcid.org/0000-0003-3560-8780"
+  - family-names: Becker
+    given-names: Nils B.
+    orcid: "https://orcid.org/0000-0002-7490-6425"
+  date-published: 2026-12-04
+  doi: 10.21105/joss.11223
+  issn: 2475-9066
+  issue: 128
+  journal: Journal of Open Source Software
+  publisher:
+    name: Open Journals
+  start: 11223
+  title: "ABCdeZ.jl: Simulation-based Bayesian inference and model
+    evidence estimation in Julia"
+  type: article
+  url: "https://joss.theoj.org/papers/10.21105/joss.11223"
+  volume: 11
+title: "ABCdeZ.jl: Simulation-based Bayesian inference and model
+  evidence estimation in Julia"
