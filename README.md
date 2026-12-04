@@ -5,6 +5,7 @@
 [![Documentation](https://github.com/mauricelanghinrichs/ABCdeZ.jl/actions/workflows/Documentation.yml/badge.svg?branch=main)](https://github.com/mauricelanghinrichs/ABCdeZ.jl/actions/workflows/Documentation.yml)
 [![](https://img.shields.io/badge/docs-dev-blue.svg)](https://mauricelanghinrichs.github.io/ABCdeZ.jl/dev/)
 [![](https://img.shields.io/badge/docs-stable-blue.svg)](https://mauricelanghinrichs.github.io/ABCdeZ.jl/stable/)
+[![status](https://joss.theoj.org/papers/acaffaf92bfa5453f31632c116bbc545/status.svg)](https://joss.theoj.org/papers/acaffaf92bfa5453f31632c116bbc545)
 
 Approximate Bayesian Computation (**ABC**) with differential evolution (**de**) moves and model evidence (**Z**) estimates.
 
@@ -42,3 +43,7 @@ See the [documentation](https://mauricelanghinrichs.github.io/ABCdeZ.jl/dev/#Com
 ### Authors
 
 ABCdeZ.jl was developed [@TSB](https://www.dkfz.de/en/theoretical-systems-biology) by [Maurice Langhinrichs](mailto:m.langhinrichs@icloud.com) and Nils Becker. Some part of the code base was adapted from [KissABC.jl](https://github.com/francescoalemanno/KissABC.jl); please visit the documentation for a complete list of references.
+
+### Citation
+
+If you use this software, please cite our [article](https://joss.theoj.org/papers/10.21105/joss.11223) in the Journal of Open Source Software.
