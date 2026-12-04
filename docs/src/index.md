@@ -359,6 +359,9 @@ If you find a bug or unexpected behaviour, please open an issue [here](https://g
 
 If you have questions about using the software, please open an issue [here](https://github.com/mauricelanghinrichs/ABCdeZ.jl/issues) and describe what you are trying to achieve. We aim to respond as soon as possible.
 
+## Citation
+
+If you use this software, please cite our [article](https://joss.theoj.org/papers/10.21105/joss.11223) in the Journal of Open Source Software.
 
 ## References
 
